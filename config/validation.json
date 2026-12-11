@@ -19,5 +19,7 @@
   ],
   "full_reproduction": "passed",
   "neural_inference_rerun": false,
-  "source_presentation_embedded_exhibits": 13
+  "source_presentation_embedded_exhibits": 13,
+  "published_asset_sha256_verified": true,
+  "github_invariants_run": "https://github.com/Energy-Data-Science/weather-upstream-cause-analysis/actions/runs/48764548627"
 }
