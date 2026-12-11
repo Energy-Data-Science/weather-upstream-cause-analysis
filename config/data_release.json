@@ -1,0 +1,26 @@
+{
+  "repository": "Energy-Data-Science/weather-upstream-cause-analysis",
+  "tag": "v1.0.0",
+  "assets": [
+    {
+      "name": "weather-inputs-v1.tar.gz",
+      "bytes": 157730336,
+      "sha256": "82e9a726bd074294a01da500f81115210c797e8424de0b284835418a76c5d95a",
+      "bundle": "inputs"
+    },
+    {
+      "name": "weather-prepared-v1.tar.gz",
+      "bytes": 61517744,
+      "sha256": "ef240b866a590fd423b90ecc3a06d7412a14b28c12c89c778e47926e41019571",
+      "bundle": "prepared"
+    },
+    {
+      "name": "weather-forecasts-v1.tar.gz",
+      "bytes": 133648767,
+      "sha256": "8405e3e06beb4f6eb69032b16a8e1cfc2bc5255403e5ec8782f6d374ab67d2b4",
+      "bundle": "forecasts"
+    }
+  ],
+  "forecast_configurations": 360,
+  "forecast_rows": 4775544
+}

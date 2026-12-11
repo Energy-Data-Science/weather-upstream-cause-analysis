@@ -1,0 +1,17 @@
+{
+  "zones": [
+    "BE",
+    "DE",
+    "FR",
+    "DK1",
+    "DK2",
+    "PT"
+  ],
+  "excluded_zones": [
+    "NL",
+    "ES"
+  ],
+  "comparison_figures": "NL removed from power-MAE, weather-RMSE and direct weather RMSE/R2 overviews",
+  "causal_experiment_scope": "NL excluded; no causal intervention experiment has been launched",
+  "archived_forecasts": "Previously saved NL files retained as historical outputs"
+}

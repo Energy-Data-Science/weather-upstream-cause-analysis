@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-11",
+  "unit_tests": 5,
+  "source_prepared_parity_files": 66,
+  "archived_configurations": 360,
+  "archived_forecast_rows": 4775544,
+  "pooled_matched_mae_checks": 330,
+  "annual_and_pooled_metric_rows": 990,
+  "metric_columns_verified": [
+    "n",
+    "cutoffs",
+    "mae",
+    "gfs_mae",
+    "tso_mae",
+    "mae_change_pct",
+    "rmse",
+    "r2",
+    "bias"
+  ],
+  "full_reproduction": "passed",
+  "neural_inference_rerun": false,
+  "source_presentation_embedded_exhibits": 13
+}

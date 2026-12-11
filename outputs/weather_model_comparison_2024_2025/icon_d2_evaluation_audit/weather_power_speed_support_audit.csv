@@ -1,0 +1,9 @@
+family,zone,power_rows_before,matched_rows,excluded_weather_rows
+timesfm3,BE,14624,14623,1
+timesfm3,DE,15288,15287,1
+timesfm3,DK1,10169,10168,1
+timesfm3,DK2,10169,10168,1
+timestral,BE,14624,14623,1
+timestral,DE,15288,15287,1
+timestral,DK1,10169,10168,1
+timestral,DK2,10169,10168,1

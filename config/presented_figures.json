@@ -1,0 +1,67 @@
+[
+  {
+    "slide": 110,
+    "path": "results/presented/slide_110_image_1.png",
+    "sha256": "7af5b60d707811f6487517e700536001999cf87cc34b32e8510f1a8b5e063742"
+  },
+  {
+    "slide": 111,
+    "path": "results/presented/slide_111_image_1.png",
+    "sha256": "533a936e2cb096256ea3d287917a86e1153e4bd7595cb0baa0a786bef5471f9f"
+  },
+  {
+    "slide": 111,
+    "path": "results/presented/slide_111_image_2.png",
+    "sha256": "533a936e2cb096256ea3d287917a86e1153e4bd7595cb0baa0a786bef5471f9f"
+  },
+  {
+    "slide": 112,
+    "path": "results/presented/slide_112_image_1.png",
+    "sha256": "9da383c219f7866dc975d40eaf63cf71680502ea9380890f2b0211a1356109ef"
+  },
+  {
+    "slide": 112,
+    "path": "results/presented/slide_112_image_2.png",
+    "sha256": "9da383c219f7866dc975d40eaf63cf71680502ea9380890f2b0211a1356109ef"
+  },
+  {
+    "slide": 123,
+    "path": "results/presented/slide_123_image_1.png",
+    "sha256": "445b6e0e0d55a77a334f31c578a1d3f21d6c9b3bd642af1c069ce7c003647755"
+  },
+  {
+    "slide": 123,
+    "path": "results/presented/slide_123_image_2.png",
+    "sha256": "78a17f1092ac9c901f9a470be11caaed0f3197c35bab51f42395c1f0fe9f2a29"
+  },
+  {
+    "slide": 124,
+    "path": "results/presented/slide_124_image_1.jpeg",
+    "sha256": "929f2e546aff657637056f4834f7a47170921e35344b3ee297d2bed202739ee5"
+  },
+  {
+    "slide": 125,
+    "path": "results/presented/slide_125_image_1.png",
+    "sha256": "0711b97aa6e6a70b09bdbd4141afe7551607e43664a39f2a354a2b5713dfe589"
+  },
+  {
+    "slide": 126,
+    "path": "results/presented/slide_126_image_1.png",
+    "sha256": "775273bf52025e832b2e379caa8f5186860d01d786591e988570ee5944b0dd5d"
+  },
+  {
+    "slide": 126,
+    "path": "results/presented/slide_126_image_2.png",
+    "sha256": "775273bf52025e832b2e379caa8f5186860d01d786591e988570ee5944b0dd5d"
+  },
+  {
+    "slide": 127,
+    "path": "results/presented/slide_127_image_1.png",
+    "sha256": "bc3e10567d632eeed7f0b9f49780376e5cf7458fe265de78094d3eba76e43b06"
+  },
+  {
+    "slide": 128,
+    "path": "results/presented/slide_128_image_1.png",
+    "sha256": "f5b91508140378a2890f432d1f8906d8734b8296368a55f5203887e74e638186"
+  }
+]

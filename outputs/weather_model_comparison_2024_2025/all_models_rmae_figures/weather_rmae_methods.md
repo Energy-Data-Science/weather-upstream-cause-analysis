@@ -1,0 +1,7 @@
+# Weather rMAE methods
+
+Wind speed and wind direction are verified against ERA5 for 2024–2025. rMAE = candidate MAE / GFS MAE on identical point-hours for each candidate–GFS pair. All available candidate coverage is used, restricted to ERA5/GFS shared points; there is no selection for winning candidates. The same complete speed/direction point-hour mask is used for both metrics. Pointwise absolute errors are pooled, without spatial averaging before error calculation. Direction MAE uses the shortest circular angular difference, from 0 to 180 degrees. Direction errors include low-speed hours; direction becomes less physically informative near calm conditions. Near-zero sine/cosine vector norms are excluded.
+
+These weather matrices have one value per zone/weather dataset, so no generation-model facets are needed. Both weather metrics use the same colour and dot-axis limits, derived from their combined range. Grey cells/dashes and absent dots indicate unavailable combinations. NL and ES are excluded.
+
+Evaluation samples are pairwise matched weather point-hours, not the generation forecasts' restricted origin/hour sample. Candidate coverage and date ranges vary between pairs; the CSV records exact points and counts. The GFS denominator is recalculated on each candidate's shared points and hours. ERA5 is a reanalysis proxy. Forecast issue-time/lead-time provenance is unverified, so these results do not certify operational lead-time skill. Units for speed are provisional; rMAE is unitless. No inference was rerun.

@@ -1,0 +1,72 @@
+[
+  {
+    "path": "scripts/compare_offshore_weather_models.py",
+    "original_sha256": "61e09258fc0910b9e7ea1e300959072ed99444c39dd781b9b104245fbc5aa7d3",
+    "portable_sha256": "d7e0c4cf9ce1f665200ab41af260b6dae9a23f30b7558abafe17b2d0e0843b7f"
+  },
+  {
+    "path": "scripts/report_offshore_weather_comparison.py",
+    "original_sha256": "4d1dc093fd54520122ea5263b645bcf90020b0644a6c8fc15ec1bd91dd2b2f0b",
+    "portable_sha256": "f5428ac977cb421bf4174299b02cb0450d2564b6f675225cc81ec97e6d7ef0fa"
+  },
+  {
+    "path": "scripts/analyze_high_wind_alignment.py",
+    "original_sha256": "8cf0213e9c197b149d107cff99ecc754f1d58de83ea909440073e1291e17ea7a",
+    "portable_sha256": "8cf0213e9c197b149d107cff99ecc754f1d58de83ea909440073e1291e17ea7a"
+  },
+  {
+    "path": "scripts/plot_weather_skill_and_bias.py",
+    "original_sha256": "6113a3219efed002f125ce712ad1242a4b763bd6733c7f061716423dfbf878d8",
+    "portable_sha256": "6113a3219efed002f125ce712ad1242a4b763bd6733c7f061716423dfbf878d8"
+  },
+  {
+    "path": "scripts/plot_weather_power_improvements.py",
+    "original_sha256": "9192e3cbfc209053889d8bfb5812f9687cb05d2fc34755a7d09dd8e47610feda",
+    "portable_sha256": "711048afe200110aa9b8f434fdbb26fac015eded031fafd744989cede5d8be67"
+  },
+  {
+    "path": "scripts/plot_all_models_rmae.py",
+    "original_sha256": "2e1c06e4afcc25ef5a802f4c36ee4235d916d1ba9166e66032d5ee50eec2a6a4",
+    "portable_sha256": "2e1c06e4afcc25ef5a802f4c36ee4235d916d1ba9166e66032d5ee50eec2a6a4"
+  },
+  {
+    "path": "scripts/plot_weather_rmae.py",
+    "original_sha256": "6b38b05a26e8e05f6355b5cf56cad90eb7261fe9526e25bca3c931044d18963f",
+    "portable_sha256": "6b38b05a26e8e05f6355b5cf56cad90eb7261fe9526e25bca3c931044d18963f"
+  },
+  {
+    "path": "scripts/plot_timesfm3_winners_by_speed.py",
+    "original_sha256": "164eff3b1e167885d897e873448265436d0d4b7b24e5f5c508a04e2ac48b19bb",
+    "portable_sha256": "164eff3b1e167885d897e873448265436d0d4b7b24e5f5c508a04e2ac48b19bb"
+  },
+  {
+    "path": "scripts/plot_timestral_winners_by_speed.py",
+    "original_sha256": "197a32975064ee457b8ca9656c08d50aec1cf3b9af0012fc38f38e3914c32bbe",
+    "portable_sha256": "197a32975064ee457b8ca9656c08d50aec1cf3b9af0012fc38f38e3914c32bbe"
+  },
+  {
+    "path": "scripts/check_icon_d2_weather_power_speed.py",
+    "original_sha256": "95d94d05d13b4278e784c63d3cd88824312abbc2dc9d4fe4bcc4a4ada490c07b",
+    "portable_sha256": "95d94d05d13b4278e784c63d3cd88824312abbc2dc9d4fe4bcc4a4ada490c07b"
+  },
+  {
+    "path": "scripts/plot_direction_power_comparisons.py",
+    "original_sha256": "69ad5677128efc4c4747c6e5d849953d9890512ee62f892d6f3fd816ac47ac40",
+    "portable_sha256": "69ad5677128efc4c4747c6e5d849953d9890512ee62f892d6f3fd816ac47ac40"
+  },
+  {
+    "path": "scripts/plot_direction_polar.py",
+    "original_sha256": "e4fa0470ea63d0b0852b0e570fe2787f8c6768a7f998ed680b90579f317e0efd",
+    "portable_sha256": "e4fa0470ea63d0b0852b0e570fe2787f8c6768a7f998ed680b90579f317e0efd"
+  },
+  {
+    "path": "scripts/audit_icon_d2_evaluation.py",
+    "original_sha256": "d3c93e23f533503fe0c40423cbeddabfb9ccff1198e5283cb88e21f29e4db2eb",
+    "portable_sha256": "d3c93e23f533503fe0c40423cbeddabfb9ccff1198e5283cb88e21f29e4db2eb"
+  },
+  {
+    "path": "scripts/audit_weather_power_reduction_magnitudes.py",
+    "original_sha256": "af81025e6f947924f98e92548de2d2f9737c37bc926770cdebe1ba1c79c843ea",
+    "portable_sha256": "af81025e6f947924f98e92548de2d2f9737c37bc926770cdebe1ba1c79c843ea"
+  }
+]

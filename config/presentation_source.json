@@ -1,0 +1,194 @@
+{
+  "source_name": "Coreso - update - 09 November.pptx",
+  "source_sha256": "c23edf473a397ae71f0da766259d5cb2a08a4e44ce075e96e177ab185901837b",
+  "slides": [
+    {
+      "slide": 110,
+      "text": [
+        "Upstream cause analysis of weather data ",
+        "Offshore wind generation forecast errors using different weather models",
+        "MAE reduction from ICON-EU\u00a0vs TSO forecasts: \u2248 ",
+        "30%"
+      ],
+      "images": [
+        {
+          "media": "ppt/media/image118.png",
+          "sha256": "7af5b60d707811f6487517e700536001999cf87cc34b32e8510f1a8b5e063742",
+          "path": "results/presented/slide_110_image_1.png"
+        }
+      ]
+    },
+    {
+      "slide": 111,
+      "text": [
+        "Upstream cause analysis of weather data ",
+        "TimesFM3: wind speed MAE change ",
+        "VS",
+        " power MAE change",
+        "Common cases: ",
+        "Weather better, power better; ",
+        "Rare\u00a0cases:",
+        " Weather better, power worse",
+        "Wind direction has similar pattern",
+        "Weather better, power better",
+        "Weather worse, power worse",
+        "Weather worse, power better",
+        "Weather better, power worse"
+      ],
+      "images": [
+        {
+          "media": "ppt/media/image119.png",
+          "sha256": "533a936e2cb096256ea3d287917a86e1153e4bd7595cb0baa0a786bef5471f9f",
+          "path": "results/presented/slide_111_image_1.png"
+        },
+        {
+          "media": "ppt/media/image119.png",
+          "sha256": "533a936e2cb096256ea3d287917a86e1153e4bd7595cb0baa0a786bef5471f9f",
+          "path": "results/presented/slide_111_image_2.png"
+        }
+      ]
+    },
+    {
+      "slide": 112,
+      "text": [
+        "Upstream cause analysis of weather data ",
+        "TimesFM3: forecasted power MAE change by wind speed",
+        "The largest percentage reductions occur at low speed\u00a0(2-4m/s) or middle speed (5-8m/s)"
+      ],
+      "images": [
+        {
+          "media": "ppt/media/image120.png",
+          "sha256": "9da383c219f7866dc975d40eaf63cf71680502ea9380890f2b0211a1356109ef",
+          "path": "results/presented/slide_112_image_1.png"
+        },
+        {
+          "media": "ppt/media/image120.png",
+          "sha256": "9da383c219f7866dc975d40eaf63cf71680502ea9380890f2b0211a1356109ef",
+          "path": "results/presented/slide_112_image_2.png"
+        }
+      ]
+    },
+    {
+      "slide": 113,
+      "text": [
+        "Upstream cause analysis of weather data ",
+        "ICON series models are better in weather forecast accuracy.",
+        " ",
+        "Better weather accuracy often leads to better forecasts for offshore wind generation; ",
+        "while error reductions in power generation forecasts are usually smaller than in weather forecast; also, weather and power forecast errors can diverge at very low and high wind speeds.",
+        "Power generation MAE reductions are generally the largest at low/moderate wind speeds.",
+        " ",
+        "South winds show strong accuracy improvements and consistent generation improvements.",
+        "Conclusions"
+      ],
+      "images": []
+    },
+    {
+      "slide": 123,
+      "text": [
+        "Appendix",
+        "Weather forecast errors of different models (2024-2025)"
+      ],
+      "images": [
+        {
+          "media": "ppt/media/image129.png",
+          "sha256": "445b6e0e0d55a77a334f31c578a1d3f21d6c9b3bd642af1c069ce7c003647755",
+          "path": "results/presented/slide_123_image_1.png"
+        },
+        {
+          "media": "ppt/media/image130.png",
+          "sha256": "78a17f1092ac9c901f9a470be11caaed0f3197c35bab51f42395c1f0fe9f2a29",
+          "path": "results/presented/slide_123_image_2.png"
+        }
+      ]
+    },
+    {
+      "slide": 124,
+      "text": [
+        "Appendix",
+        "Offshore wind generation forecast errors using different weather models"
+      ],
+      "images": [
+        {
+          "media": "ppt/media/image131.jpeg",
+          "sha256": "929f2e546aff657637056f4834f7a47170921e35344b3ee297d2bed202739ee5",
+          "path": "results/presented/slide_124_image_1.jpeg"
+        }
+      ]
+    },
+    {
+      "slide": 125,
+      "text": [
+        "ICON-D2: forecasted wind speed and ",
+        "power MAE",
+        "Large discrepancy",
+        "\u00a0at high speed",
+        "Most cases at 5-8m/s",
+        "Large discrepancy ",
+        "at very low speed",
+        "Reduction in power error: ",
+        "normally smaller than in wind speed error",
+        "Similar trend at mid speed ",
+        "Appendix"
+      ],
+      "images": [
+        {
+          "media": "ppt/media/image132.png",
+          "sha256": "0711b97aa6e6a70b09bdbd4141afe7551607e43664a39f2a354a2b5713dfe589",
+          "path": "results/presented/slide_125_image_1.png"
+        }
+      ]
+    },
+    {
+      "slide": 126,
+      "text": [
+        "ICON-D2: ",
+        "forecasted ",
+        "wind direction and ",
+        "power MAE",
+        "Reduction in power error: ",
+        "normally smaller than in wind direction error",
+        "Most consistent reduction at South",
+        "Appendix"
+      ],
+      "images": [
+        {
+          "media": "ppt/media/image133.png",
+          "sha256": "775273bf52025e832b2e379caa8f5186860d01d786591e988570ee5944b0dd5d",
+          "path": "results/presented/slide_126_image_1.png"
+        },
+        {
+          "media": "ppt/media/image133.png",
+          "sha256": "775273bf52025e832b2e379caa8f5186860d01d786591e988570ee5944b0dd5d",
+          "path": "results/presented/slide_126_image_2.png"
+        }
+      ]
+    },
+    {
+      "slide": 127,
+      "text": [
+        "Appendix"
+      ],
+      "images": [
+        {
+          "media": "ppt/media/image134.png",
+          "sha256": "bc3e10567d632eeed7f0b9f49780376e5cf7458fe265de78094d3eba76e43b06",
+          "path": "results/presented/slide_127_image_1.png"
+        }
+      ]
+    },
+    {
+      "slide": 128,
+      "text": [
+        "Appendix"
+      ],
+      "images": [
+        {
+          "media": "ppt/media/image135.png",
+          "sha256": "f5b91508140378a2890f432d1f8906d8734b8296368a55f5203887e74e638186",
+          "path": "results/presented/slide_128_image_1.png"
+        }
+      ]
+    }
+  ]
+}

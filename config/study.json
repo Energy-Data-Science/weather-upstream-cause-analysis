@@ -1,0 +1,38 @@
+{
+  "zones": [
+    "BE",
+    "DE",
+    "FR",
+    "DK1",
+    "DK2",
+    "PT"
+  ],
+  "excluded_zones": [
+    "NL",
+    "ES"
+  ],
+  "years": [
+    2024,
+    2025
+  ],
+  "forecast_origin": "18:00 Europe/Brussels daily",
+  "horizon": 24,
+  "delivery_year_filter": "UTC 2024 and 2025",
+  "as_of_availability": "unknown: no issue time or lead time in supplied files",
+  "units": "as supplied; provisionally m/s, confirm API request",
+  "actual_policy": "exclude Actual Consumption; prefer Actual Aggregated; use legacy generation observations for gaps; hourly mean; never impute test actuals; historical context only interpolate gaps up to 48 hours",
+  "fill_policy": "within each context/future window separately; interpolate at most 3 consecutive missing covariate hours; no bridging long gaps",
+  "height_policy": "preserve supplied 100m (some already estimated); missing 100m uses log-height interpolation if 80/120 present, otherwise alpha=.11 power law; direction circular interpolation or nearest height",
+  "contexts": {
+    "ridge": 2208,
+    "xgboost": 720,
+    "chronos2": 2160,
+    "timesfm3": 2208,
+    "t0_gamma": 2208,
+    "timestral": 2208
+  },
+  "ridge_status": "supplementary dashboard baseline; no historical offshore Ridge optimum exists",
+  "selection": "freeze archived best weather+TSO case; do not tune on new weather comparison test outcomes",
+  "source_weather": "data/raw_weather",
+  "source_dashboard": "scripts/foundation_runtime.py"
+}

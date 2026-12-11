@@ -1,0 +1,1482 @@
+[
+  {
+    "zone": "BE",
+    "weather_model": "arome_france",
+    "source_model": "arome_france",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "BE",
+    "weather_model": "dmi_harmonie_arome_europe",
+    "source_model": "dmi_harmonie_arome_europe",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "BE",
+    "weather_model": "era5",
+    "source_model": "era5",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "reanalysis_reference"
+  },
+  {
+    "zone": "BE",
+    "weather_model": "icon_d2",
+    "source_model": "icon_d2",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "BE",
+    "weather_model": "icon_eu",
+    "source_model": "icon_eu",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "BE",
+    "weather_model": "icon_global",
+    "source_model": "icon_global",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "BE",
+    "weather_model": "knmi_harmonie_arome_netherlands",
+    "source_model": "knmi_harmonie_arome_netherlands",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "BE",
+    "weather_model": "meteofrance_arome_france_hd",
+    "source_model": "meteofrance_arome_france_hd",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "BE",
+    "weather_model": "meteofrance_arpege_europe",
+    "source_model": "meteofrance_arpege_europe",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "BE",
+    "weather_model": "ncep_gfs_global",
+    "source_model": "ncep_gfs_global",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DE",
+    "weather_model": "arome_france",
+    "source_model": "arome_france",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DE",
+    "weather_model": "dmi_harmonie_arome_europe",
+    "source_model": "dmi_harmonie_arome_europe",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DE",
+    "weather_model": "era5",
+    "source_model": "era5",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "reanalysis_reference"
+  },
+  {
+    "zone": "DE",
+    "weather_model": "icon_d2",
+    "source_model": "icon_d2",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DE",
+    "weather_model": "icon_eu",
+    "source_model": "icon_eu",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DE",
+    "weather_model": "icon_global",
+    "source_model": "icon_global",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DE",
+    "weather_model": "knmi_harmonie_arome_netherlands",
+    "source_model": "knmi_harmonie_arome_netherlands",
+    "points": [
+      1,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DE",
+    "weather_model": "meteofrance_arome_france_hd",
+    "source_model": "meteofrance_arome_france_hd",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DE",
+    "weather_model": "meteofrance_arpege_europe",
+    "source_model": "meteofrance_arpege_europe",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DE",
+    "weather_model": "ncep_gfs_global",
+    "source_model": "ncep_gfs_global",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DE",
+    "weather_model": "ncep_gfs_global__points_1-3-4",
+    "source_model": "ncep_gfs_global",
+    "points": [
+      1,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "coverage_control"
+  },
+  {
+    "zone": "FR",
+    "weather_model": "arome_france",
+    "source_model": "arome_france",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "FR",
+    "weather_model": "dmi_harmonie_arome_europe",
+    "source_model": "dmi_harmonie_arome_europe",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "FR",
+    "weather_model": "era5",
+    "source_model": "era5",
+    "points": [
+      1,
+      2,
+      3
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3"
+    ],
+    "role": "reanalysis_reference"
+  },
+  {
+    "zone": "FR",
+    "weather_model": "icon_d2",
+    "source_model": "icon_d2",
+    "points": [
+      1,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p4",
+      "sin_p1",
+      "sin_p4",
+      "cos_p1",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "FR",
+    "weather_model": "icon_eu",
+    "source_model": "icon_eu",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "FR",
+    "weather_model": "icon_global",
+    "source_model": "icon_global",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "FR",
+    "weather_model": "knmi_harmonie_arome_netherlands",
+    "source_model": "knmi_harmonie_arome_netherlands",
+    "points": [
+      1,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p4",
+      "sin_p1",
+      "sin_p4",
+      "cos_p1",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "FR",
+    "weather_model": "meteofrance_arome_france_hd",
+    "source_model": "meteofrance_arome_france_hd",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "FR",
+    "weather_model": "meteofrance_arpege_europe",
+    "source_model": "meteofrance_arpege_europe",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "FR",
+    "weather_model": "ncep_gfs_global",
+    "source_model": "ncep_gfs_global",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "FR",
+    "weather_model": "ncep_gfs_global__points_1-2-3",
+    "source_model": "ncep_gfs_global",
+    "points": [
+      1,
+      2,
+      3
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3"
+    ],
+    "role": "coverage_control"
+  },
+  {
+    "zone": "FR",
+    "weather_model": "ncep_gfs_global__points_1-4",
+    "source_model": "ncep_gfs_global",
+    "points": [
+      1,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p4",
+      "sin_p1",
+      "sin_p4",
+      "cos_p1",
+      "cos_p4"
+    ],
+    "role": "coverage_control"
+  },
+  {
+    "zone": "DK1",
+    "weather_model": "dmi_harmonie_arome_europe",
+    "source_model": "dmi_harmonie_arome_europe",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK1",
+    "weather_model": "era5",
+    "source_model": "era5",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "reanalysis_reference"
+  },
+  {
+    "zone": "DK1",
+    "weather_model": "icon_d2",
+    "source_model": "icon_d2",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK1",
+    "weather_model": "icon_eu",
+    "source_model": "icon_eu",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK1",
+    "weather_model": "icon_global",
+    "source_model": "icon_global",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK1",
+    "weather_model": "knmi_harmonie_arome_netherlands",
+    "source_model": "knmi_harmonie_arome_netherlands",
+    "points": [
+      1,
+      3
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p3",
+      "sin_p1",
+      "sin_p3",
+      "cos_p1",
+      "cos_p3"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK1",
+    "weather_model": "meteofrance_arpege_europe",
+    "source_model": "meteofrance_arpege_europe",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK1",
+    "weather_model": "ncep_gfs_global",
+    "source_model": "ncep_gfs_global",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK1",
+    "weather_model": "ncep_gfs_global__points_1-3",
+    "source_model": "ncep_gfs_global",
+    "points": [
+      1,
+      3
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p3",
+      "sin_p1",
+      "sin_p3",
+      "cos_p1",
+      "cos_p3"
+    ],
+    "role": "coverage_control"
+  },
+  {
+    "zone": "DK2",
+    "weather_model": "arome_france",
+    "source_model": "arome_france",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK2",
+    "weather_model": "dmi_harmonie_arome_europe",
+    "source_model": "dmi_harmonie_arome_europe",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK2",
+    "weather_model": "era5",
+    "source_model": "era5",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "reanalysis_reference"
+  },
+  {
+    "zone": "DK2",
+    "weather_model": "icon_d2",
+    "source_model": "icon_d2",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK2",
+    "weather_model": "icon_eu",
+    "source_model": "icon_eu",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK2",
+    "weather_model": "icon_global",
+    "source_model": "icon_global",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK2",
+    "weather_model": "meteofrance_arome_france_hd",
+    "source_model": "meteofrance_arome_france_hd",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK2",
+    "weather_model": "meteofrance_arpege_europe",
+    "source_model": "meteofrance_arpege_europe",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "DK2",
+    "weather_model": "ncep_gfs_global",
+    "source_model": "ncep_gfs_global",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "PT",
+    "weather_model": "arome_france",
+    "source_model": "arome_france",
+    "points": [
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p3",
+      "speed_p4",
+      "sin_p3",
+      "sin_p4",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "PT",
+    "weather_model": "dmi_harmonie_arome_europe",
+    "source_model": "dmi_harmonie_arome_europe",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "PT",
+    "weather_model": "era5",
+    "source_model": "era5",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "reanalysis_reference"
+  },
+  {
+    "zone": "PT",
+    "weather_model": "icon_eu",
+    "source_model": "icon_eu",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "PT",
+    "weather_model": "icon_global",
+    "source_model": "icon_global",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "PT",
+    "weather_model": "meteofrance_arome_france_hd",
+    "source_model": "meteofrance_arome_france_hd",
+    "points": [
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p3",
+      "speed_p4",
+      "sin_p3",
+      "sin_p4",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "PT",
+    "weather_model": "meteofrance_arpege_europe",
+    "source_model": "meteofrance_arpege_europe",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "PT",
+    "weather_model": "ncep_gfs_global",
+    "source_model": "ncep_gfs_global",
+    "points": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p1",
+      "speed_p2",
+      "speed_p3",
+      "speed_p4",
+      "sin_p1",
+      "sin_p2",
+      "sin_p3",
+      "sin_p4",
+      "cos_p1",
+      "cos_p2",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "forecast_candidate"
+  },
+  {
+    "zone": "PT",
+    "weather_model": "ncep_gfs_global__points_3-4",
+    "source_model": "ncep_gfs_global",
+    "points": [
+      3,
+      4
+    ],
+    "covariates": [
+      "speed_p3",
+      "speed_p4",
+      "sin_p3",
+      "sin_p4",
+      "cos_p3",
+      "cos_p4"
+    ],
+    "role": "coverage_control"
+  }
+]
